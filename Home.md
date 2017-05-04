@@ -22,3 +22,12 @@ copy data to my path
 ---
 cp /lustre/projects/staton/projects/wenjing_chicken/raw_data/* .
 ---
+mkdir analysis
+pwd
+ls
+
+
+detar
+----
+tar -xvf 8_10359_01_LT1_HJ33G_1085.tar
+---
