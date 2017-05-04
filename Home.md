@@ -16,4 +16,6 @@ make a new directory
  mkdir raw_read
  cd raw_read
 ---
+copy data to my path 
+cp /lustre/projects/staton/projects/wenjing_chicken/raw_data/* .
 
