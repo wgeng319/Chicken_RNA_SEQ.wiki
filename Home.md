@@ -22,6 +22,8 @@ copy data to my path
 ---
 cp /lustre/projects/staton/projects/wenjing_chicken/raw_data/* .
 ---
+
+
 mkdir analysis
 pwd
 ls
